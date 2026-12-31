@@ -11,7 +11,7 @@
   "dependencies": {
     "aos": "^2.3.4",
     "dotenv": "^16.4.1",
-    "firebase": "^10.8.0",
+    "firebase": "^10.9.0",
     "next": "14.0.4",
     "next-auth": "^4.24.15",
     "prop-types": "^15.8.1",
